@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0169-majority-element](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0200-number-of-islands) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0132-palindrome-partitioning-ii) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0695-max-area-of-island) |
@@ -261,11 +264,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
