@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0344-reverse-string) |
 | [0845-longest-mountain-in-array](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0845-longest-mountain-in-array) |
+| [0876-middle-of-the-linked-list](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1048-longest-string-chain](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1048-longest-string-chain) |
 ## String
 |  |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0002-add-two-numbers) |
 | [0023-merge-k-sorted-lists](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0876-middle-of-the-linked-list](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
