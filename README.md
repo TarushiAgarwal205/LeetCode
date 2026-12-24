@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 | [0518-coin-change-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0410-split-array-largest-sum) |
+| [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Interactive
@@ -277,12 +279,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
+| [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
+| [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -355,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0141-linked-list-cycle) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
