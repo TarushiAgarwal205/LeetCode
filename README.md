@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1248-count-number-of-nice-subarrays](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1289-minimum-falling-path-sum-ii) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Hash Table
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Interactive
 |  |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1048-longest-string-chain](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1048-longest-string-chain) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## String
 |  |
 | ------- |
@@ -282,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -289,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -365,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
+## Cartesian Tree
+|  |
+| ------- |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 <!---LeetCode Topics End-->
