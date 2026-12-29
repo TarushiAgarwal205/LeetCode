@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [0735-asteroid-collision](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0735-asteroid-collision) |
 | [0740-delete-and-earn](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [0904-fruit-into-baskets](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0904-fruit-into-baskets) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0456-132-pattern](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0456-132-pattern) |
+| [0735-asteroid-collision](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0735-asteroid-collision) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Monotonic Stack
 |  |
@@ -374,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/TarushiAgarwal205/LeetCode/tree/master/1793-maximum-score-of-a-good-subarray) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/TarushiAgarwal205/LeetCode/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
